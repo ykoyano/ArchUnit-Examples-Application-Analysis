@@ -1,3 +1,5 @@
+
+
 # ArchUnit-Examples-Application-Analysis
 
 This is a sample repository for application analysis using ArchUnit, which I introduced in [my presentation in JJUG CCC 2020 fall](https://confengine.com/jjug-ccc-2020-fall/proposal/14765/archunit).
@@ -6,7 +8,7 @@ This is a sample repository for application analysis using ArchUnit, which I int
 
 ### scanDependenciesFromControllerToExternalApi
 
-A gradle task that generates a table of which external API endpoints depend on the API endpoints of the Controller class in `/build/scan/Controller-to-ExternalApiUrl.csv`
+A gradle task that generates a table of which external API endpoints depend on the API endpoints of the Controller class in `build/scan/Controller-to-ExternalApiUrl.csv`
 
 Gradle tasks can be executed with the following commands
 ```
